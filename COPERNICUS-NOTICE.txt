@@ -1,0 +1,5 @@
+Copernicus DEM GLO-30 / 지형 데이터 이용 고지
+
+이 게임의 지형 제작에는 Copernicus WorldDEM-30이 사용되었습니다. 저작권 표시는 게임 내 제작 자료 및 CREDITS.md에 있습니다. 게임은 EU, ESA, 데이터 제공자 또는 Copernicus 프로그램의 공식 프로젝트가 아닙니다.
+
+법률에 따라 또는 위임을 받아 Copernicus 프로그램을 담당하는 기관은 Copernicus WorldDEM-30의 어떠한 이용에 대해서도 책임을 지지 않습니다.
